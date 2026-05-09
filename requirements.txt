@@ -1,9 +1,0 @@
-streamlit
-pandas
-numpy
-scikit-learn
-catboost
-bayesian-optimization
-shap
-plotly
-matplotlib
